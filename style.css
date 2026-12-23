@@ -149,6 +149,29 @@ body {
   }
 }
 
+/* Featured */
+.featured {
+  padding: 0 24px 32px;
+  text-align: center;
+}
+
+.featured h2 {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  color: var(--ink-soft);
+}
+
+.featured-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+}
+
+.featured-row img {
+  display: block;
+}
+
 /* Footer */
 footer {
   text-align: center;
